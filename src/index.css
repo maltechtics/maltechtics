@@ -1,0 +1,278 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cinematic Portfolio Design System - All colors in HSL */
+
+@layer base {
+  /* Light Theme - Clean & Professional */
+  :root {
+    /* Light Base Colors */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    /* Light Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    /* Modals */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Primary Accent - Teal/Cyan */
+    --primary: 193 100% 40%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 193 100% 50%;
+
+    /* Secondary Elements */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    /* Muted Elements */
+    --muted: 210 40% 93%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Interactive Accent - Purple */
+    --accent: 280 85% 55%;
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 280 85% 65%;
+
+    /* Error States */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & Inputs */
+    --border: 214 32% 85%;
+    --input: 214 32% 91%;
+    --ring: 193 100% 40%;
+
+    /* Neon Colors (adjusted for light theme) */
+    --neon-cyan: 193 100% 40%;
+    --neon-purple: 280 85% 55%;
+    --neon-pink: 320 85% 55%;
+    --neon-green: 142 76% 36%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(193 100% 40%) 0%, hsl(280 85% 55%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(210 40% 96%) 0%, hsl(210 40% 90%) 100%);
+    --gradient-neon: linear-gradient(45deg, hsl(193 100% 40%), hsl(280 85% 55%), hsl(320 85% 55%));
+
+    /* Shadows & Glows */
+    --shadow-neon: 0 4px 20px hsl(193 100% 40% / 0.25);
+    --shadow-purple: 0 4px 20px hsl(280 85% 55% / 0.25);
+    --shadow-glass: 0 8px 32px hsl(220 60% 50% / 0.1);
+
+    /* Animation Timings */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Dark Theme - Cinematic & Neon */
+  .dark {
+    /* Dark Base Colors */
+    --background: 222 47% 6%;
+    --foreground: 210 40% 98%;
+
+    /* Cinematic Cards */
+    --card: 222 47% 10%;
+    --card-foreground: 210 40% 98%;
+
+    /* Modals */
+    --popover: 222 47% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Neon Accent Colors */
+    --primary: 193 100% 55%;
+    --primary-foreground: 222 47% 6%;
+    --primary-glow: 193 100% 70%;
+
+    /* Glassmorphism Elements */
+    --secondary: 222 47% 14%;
+    --secondary-foreground: 210 40% 95%;
+
+    /* Muted Elements */
+    --muted: 222 47% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Interactive Accent */
+    --accent: 280 100% 65%;
+    --accent-foreground: 210 40% 98%;
+    --accent-glow: 280 100% 80%;
+
+    /* Error States */
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Borders & Inputs */
+    --border: 222 47% 20%;
+    --input: 222 47% 15%;
+    --ring: 193 100% 55%;
+
+    /* Neon Colors */
+    --neon-cyan: 193 100% 55%;
+    --neon-purple: 280 100% 65%;
+    --neon-pink: 320 100% 70%;
+    --neon-green: 127 100% 55%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(193 100% 55%) 0%, hsl(280 100% 65%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(222 47% 14%) 0%, hsl(222 47% 22%) 100%);
+    --gradient-neon: linear-gradient(45deg, hsl(193 100% 55%), hsl(280 100% 65%), hsl(320 100% 70%));
+
+    /* Shadows & Glows */
+    --shadow-neon: 0 0 20px hsl(193 100% 55% / 0.5);
+    --shadow-purple: 0 0 20px hsl(280 100% 65% / 0.5);
+    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.37);
+
+    --sidebar-background: 222 47% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 193 100% 55%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 47% 14%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 47% 20%;
+    --sidebar-ring: 193 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    overflow-x: hidden;
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Smooth scrolling with GPU acceleration */
+  html {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary-glow));
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  /* Glassmorphism effect - adapts to theme */
+  .glass {
+    background: hsl(var(--card) / 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+
+  .dark .glass {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  /* Neon glow effects */
+  .glow-cyan {
+    box-shadow: 0 0 20px hsl(var(--neon-cyan) / 0.5);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px hsl(var(--neon-purple) / 0.5);
+  }
+
+  .glow-pink {
+    box-shadow: 0 0 20px hsl(var(--neon-pink) / 0.5);
+  }
+
+  /* Text gradients */
+  .text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-neon {
+    background: var(--gradient-neon);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Cinematic grain overlay - only in dark mode */
+  .dark .grain::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  /* Floating animation */
+  .float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  /* Pulse glow animation */
+  .pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes pulseGlow {
+    from { box-shadow: 0 0 20px hsl(var(--primary) / 0.5); }
+    to { box-shadow: 0 0 30px hsl(var(--primary) / 0.8); }
+  }
+
+  /* Typed.js smooth transitions */
+  .typed-fade-out {
+    opacity: 0;
+    transition: opacity 0.3s ease-out;
+  }
+
+  .typed-cursor {
+    opacity: 1;
+    animation: typedjsBlink 0.7s infinite;
+  }
+
+  @keyframes typedjsBlink {
+    50% { opacity: 0; }
+  }
+}
